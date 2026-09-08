@@ -1,28 +1,22 @@
 ---
-title: "I'm Mahipat Jadav"
+title: "Mahipat Jadav"
 layout: "base.njk"
-description: "I work at Noon Academy, India. Previously i worked with Cleartrip, Polycom, Alpine health. I enjoy Bike riding and long walk at the beach."
+description: "Mahipat Jadav is a software architect at Bluecopa. He writes about JavaScript, AI tooling and frontend architecture."
 ---
 
-## Hi, I'm Mahipat Jadav
+# Mahipat Jadav
 
-> I work at Noon Academy, India. Previously i worked with Cleartrip, Polycom, Alpine health. I enjoy Bike riding and long walk at the beach.
+<p class="lede">I am a software architect at Bluecopa. I design and build web products, and I write about what I learn on the way.</p>
 
-<br />
+Most of my work sits close to the frontend: architecture, design systems, performance and the tooling that keeps a team fast. Lately a lot of that means putting AI to real work inside products instead of demos.
 
-### Recent blog posts
-<ul>
-{% for post in collections.posts %}
-<li><a href="{{ post.url }}">{{ post.data.title }} </a></li>
-{% endfor %}
-</ul>
+Before Bluecopa I worked at EnterpriseMinds, Noon Academy, Cleartrip, Polycom and Alpine Health.
 
-<br />
+Away from the screen I ride my bike and take long walks on the beach.
 
-#### Links
-- <a href="https://twitter.com/mhjadav">Twitter</a>
-- <a href="https://linkedin.com/in/mhjadav">LinkedIn</a>
-- <a href="https://github.com/mhjadav">Github</a>
-- <a href="mailto:mj@mojaave.com">mj@mojaave.com</a>
-- <a href="https://cv.mojaave.com">Download CV</a>
+## Recent writing
 
+{% set posts = collections.posts | reverse | head(5) %}
+{% include "post-list.njk" %}
+
+[All posts](/blog/)

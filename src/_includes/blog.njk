@@ -1,10 +1,8 @@
 ---
 layout: base.njk
 ---
-<main>
+<article>
     <h1>{{ title }}</h1>
-    <span><b>{{ date.toDateString() }}</b></span>
-    |
-    <span><b>{{ author }}</b></span>
+    <p class="post-meta">{{ date | readableDate }}</p>
     {{ content | safe }}
-</main>
+</article>
