@@ -9,10 +9,12 @@
     "build": "run-s build:sass build:eleventy",
     "watch:sass": "sass --watch src/sass/main.scss public/css/main.css",
     "watch:eleventy": "eleventy --serve",
-    "start": "run-s build:sass && run-p watch:*"
+    "start": "run-s build:sass && run-p watch:*",
+    "cv": "run-s build && node scripts/cv-pdf.js && eleventy"
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.1.6",
+    "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.2",
     "npm-run-all2": "^9.0.3",
     "sass": "^1.104.0"
   }

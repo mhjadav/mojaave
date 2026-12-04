@@ -1,0 +1,66 @@
+---
+title: "CV | Mahipat Jadav"
+layout: "base.njk"
+bodyClass: "cv-page"
+description: "CV of Mahipat Jadav, software architect and engineering leader."
+---
+<div class="cv-toolbar">
+    <a class="button" href="{{ profile.cvFile }}" download>Download PDF</a>
+</div>
+
+<article class="cv">
+    <header class="cv-head">
+        <div>
+            <h1>{{ profile.name }}</h1>
+            <p class="cv-role">{{ profile.role }}</p>
+        </div>
+        <ul class="cv-contact">
+            <li>{{ profile.location }}</li>
+            <li><a href="mailto:{{ profile.email }}">{{ profile.email }}</a></li>
+            <li><a href="https://{{ profile.site }}">{{ profile.site }}</a></li>
+            <li><a href="{{ profile.linkedin }}">linkedin.com/in/mhjadav</a></li>
+        </ul>
+    </header>
+
+    <section class="cv-section">
+        <h2>Summary</h2>
+        <p>{{ profile.summary }}</p>
+    </section>
+
+    <section class="cv-section">
+        <h2>Experience</h2>
+        {%- for job in profile.experience %}
+        <div class="cv-job">
+            <div class="cv-job-head">
+                <h3>{{ job.role }} <span>· {{ job.company }}</span></h3>
+                <p class="cv-dates">{{ job.dates }} · {{ job.place }}</p>
+            </div>
+            <ul>
+                {%- for point in job.points %}
+                <li>{{ point }}</li>
+                {%- endfor %}
+            </ul>
+        </div>
+        {%- endfor %}
+    </section>
+
+    <section class="cv-section">
+        <h2>Skills</h2>
+        <dl class="cv-skills">
+            {%- for skill in profile.skills %}
+            <dt>{{ skill.group }}</dt>
+            <dd>{{ skill.items }}</dd>
+            {%- endfor %}
+        </dl>
+    </section>
+
+    <section class="cv-section">
+        <h2>Education</h2>
+        {%- for school in profile.education %}
+        <div class="cv-job-head">
+            <h3>{{ school.degree }} <span>· {{ school.school }}</span></h3>
+            <p class="cv-dates">{{ school.dates }}</p>
+        </div>
+        {%- endfor %}
+    </section>
+</article>

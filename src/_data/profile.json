@@ -1,0 +1,210 @@
+{
+    "name": "Mahipat Jadav",
+    "role": "Software Architect & Engineering Leader",
+    "location": "Ahmedabad, India",
+    "email": "mj@mojaave.com",
+    "site": "mojaave.com",
+    "linkedin": "https://www.linkedin.com/in/mhjadav/",
+    "cvFile": "/mahipat-jadav-cv.pdf",
+    "links": [
+        { "label": "LinkedIn", "url": "https://www.linkedin.com/in/mhjadav/" },
+        { "label": "GitHub", "url": "https://github.com/mhjadav" },
+        { "label": "Medium", "url": "https://medium.com/@mjadav" },
+        { "label": "Twitter", "url": "https://twitter.com/mhjadav" }
+    ],
+    "summary": "Engineering leader with 14 years of building web products, from e-commerce and video calling to travel, edtech and enterprise finance. I combine hands-on engineering with architecture ownership and team leadership. Today I lead 8 engineers at Bluecopa, building an AI-native finance platform and an internal AI software factory.",
+    "stats": [
+        { "value": "14", "label": "years building for the web" },
+        { "value": "8", "label": "engineers I lead today" },
+        { "value": "1,160+", "label": "features shipped at Bluecopa" }
+    ],
+    "skills": [
+        { "group": "Frontend", "items": "React, Next.js, Svelte, Angular, TypeScript, JavaScript" },
+        { "group": "Backend", "items": "Node.js, Kotlin, API design" },
+        { "group": "AI", "items": "AI agents, agentic workflows, code generation, automated code review" },
+        { "group": "Architecture", "items": "SaaS, system design, distributed systems, monorepos, micro frontends" },
+        { "group": "Platforms", "items": "Supabase, PostgreSQL, Redux, Tailwind CSS" }
+    ],
+    "projects": [
+        {
+            "title": "FinanceOS",
+            "company": "Bluecopa",
+            "years": "2025 – now",
+            "summary": "A full UI rebuild of Bluecopa's finance platform, on a new monorepo connected through API Hub.",
+            "points": [
+                "Set up the base architecture, a shared design system and core product features.",
+                "Built a clear flow from product idea to architecture to engineering work.",
+                "Also worked on the Kotlin backend, local dev setup and the BEATS testing agent."
+            ],
+            "tags": ["React", "Svelte", "TypeScript", "Monorepo"]
+        },
+        {
+            "title": "Bluloop",
+            "company": "Bluecopa",
+            "years": "2025 – now",
+            "summary": "An internal AI software factory. It turns GitHub issues into reviewed pull requests.",
+            "points": [
+                "Designed the agent system: Studio, Engine, Gates and Sandbox.",
+                "One setup works across many repos, with automated build, review and checks."
+            ],
+            "tags": ["AI agents", "Code review", "Node.js"]
+        },
+        {
+            "title": "Bluecopa platform",
+            "company": "Bluecopa",
+            "years": "2024 – now",
+            "summary": "An AI-native finance SaaS used by enterprise teams. I worked on about 1,160 features.",
+            "points": [
+                "Workflows, automation, portals, dashboards, KPI cards and custom React components.",
+                "Samyx AI chat, agents and AI-powered tools.",
+                "Pipelines, allocation schedules, bank reconciliation and reusable React SDKs."
+            ],
+            "tags": ["React", "AI chat", "Micro frontends"]
+        },
+        {
+            "title": "Cash Applications & R2R",
+            "company": "Bluecopa",
+            "years": "2024 – now",
+            "summary": "Finance products for cash applications and record-to-report.",
+            "points": [
+                "Workpapers, journal entry details and data upload flows.",
+                "AI-powered bank reconciliation with automatic matching.",
+                "Enterprise demos for Deloitte, FedEx and Walmart."
+            ],
+            "tags": ["React", "TypeScript", "Finance"]
+        },
+        {
+            "title": "Noon web classroom",
+            "company": "Noon Academy",
+            "years": "2021 – 2023",
+            "summary": "Web apps for students, teachers and admins on a social learning platform.",
+            "points": [
+                "Built the new student classroom, group pages and teacher dashboard.",
+                "Planner calendar, drag and drop curriculum and payment gateway.",
+                "Owned features end to end, from design to going live."
+            ],
+            "tags": ["Next.js", "React", "SCSS"]
+        },
+        {
+            "title": "Cleartrip hotels",
+            "company": "Cleartrip",
+            "years": "2017 – 2018",
+            "summary": "Hotel search and checkout for one of India's largest travel sites.",
+            "points": [
+                "Built the Shortlist Hotel module in React, with no login needed.",
+                "Built the pricing module for final checkout prices.",
+                "Added background sync for search so hotel pages load faster."
+            ],
+            "tags": ["React", "Performance"]
+        },
+        {
+            "title": "Polycom RealPresence Web",
+            "company": "Polycom",
+            "years": "2015 – 2017",
+            "summary": "A browser-based video calling portal that works with Polycom meeting devices.",
+            "points": [
+                "Built join meeting and in-meeting features: video, menus, stats and content sharing.",
+                "Built APIs for third party clients."
+            ],
+            "tags": ["JavaScript", "WebRTC"]
+        }
+    ],
+    "experience": [
+        {
+            "role": "Software Architect",
+            "company": "Bluecopa",
+            "dates": "Aug 2025 – Present",
+            "place": "Remote",
+            "points": [
+                "Lead 8 engineers. Own architecture, technical direction and delivery.",
+                "Leading the FinanceOS UI rebuild on a new monorepo with a shared design system.",
+                "Built Bluloop, an AI software factory that turns GitHub issues into reviewed pull requests.",
+                "Built Samyx AI chat, agents, pipelines, bank reconciliation and reusable React SDKs.",
+                "Drive planning, estimation, code quality, hiring and production releases."
+            ]
+        },
+        {
+            "role": "Software Architect (Bluecopa)",
+            "company": "Enterprise Minds",
+            "dates": "Apr 2024 – Jul 2025",
+            "place": "Remote",
+            "points": [
+                "Built workflow automation with triggers, actions, conditions and run history.",
+                "Built portals, dashboards, input tables, KPI cards and a custom component builder.",
+                "Built Cash Applications and R2R products, and demos for Deloitte, FedEx and Walmart."
+            ]
+        },
+        {
+            "role": "Engineering Lead",
+            "company": "Maruti Suzuki (via Enterprise Minds)",
+            "dates": "Jan 2024 – Apr 2024",
+            "place": "Gurugram",
+            "points": [
+                "Led engineering on key apps built with Angular and Ionic."
+            ]
+        },
+        {
+            "role": "Engineering Lead",
+            "company": "Qualitia Software",
+            "dates": "Feb 2023 – Jan 2024",
+            "place": "Pune",
+            "points": [
+                "Led engineering on desktop and web apps with Electron, React and Node.js."
+            ]
+        },
+        {
+            "role": "Product Engineer II → III",
+            "company": "Noon Academy",
+            "dates": "Feb 2021 – Mar 2023",
+            "place": "Remote",
+            "points": [
+                "Built student, teacher and admin web apps with Next.js and React.",
+                "Shipped the web classroom, teacher dashboard, planner, curriculum and payments."
+            ]
+        },
+        {
+            "role": "Software Engineer",
+            "company": "Cleartrip",
+            "dates": "Mar 2017 – Jul 2018",
+            "place": "Bengaluru",
+            "points": [
+                "Rebuilt hotel search filters and built the Shortlist Hotel module in React.",
+                "Built the checkout pricing module and background sync for faster search."
+            ]
+        },
+        {
+            "role": "Software Engineer",
+            "company": "Polycom",
+            "dates": "Apr 2015 – Mar 2017",
+            "place": "Bengaluru",
+            "points": [
+                "Built in-meeting features for a browser video calling portal, with unit tests."
+            ]
+        },
+        {
+            "role": "Software Engineer",
+            "company": "Bizin",
+            "dates": "Apr 2013 – Jan 2015",
+            "place": "Ahmedabad",
+            "points": [
+                "Built search, listings and messaging for a classified ads portal."
+            ]
+        },
+        {
+            "role": "Software Engineer",
+            "company": "Alpine Health",
+            "dates": "Apr 2012 – Apr 2013",
+            "place": "Ahmedabad",
+            "points": [
+                "Built cart, payments and store pages for an e-commerce portal."
+            ]
+        }
+    ],
+    "education": [
+        {
+            "degree": "BE, Computer Science",
+            "school": "Gujarat University",
+            "dates": "2007 – 2011"
+        }
+    ]
+}

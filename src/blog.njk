@@ -1,0 +1,14 @@
+---
+title: "Writing | Mahipat Jadav"
+layout: "base.njk"
+description: "Posts by Mahipat Jadav on JavaScript, AI tooling, frontend architecture and shipping software."
+---
+<section class="page-head">
+    <h1 class="reveal">Writing</h1>
+    <p class="hero-lede reveal">Notes on JavaScript, AI tooling and building for the web. Many also live on <a href="https://medium.com/@mjadav">Medium</a>.</p>
+</section>
+
+<section class="section">
+{% set posts = collections.posts | reverse %}
+{% include "post-list.njk" %}
+</section>

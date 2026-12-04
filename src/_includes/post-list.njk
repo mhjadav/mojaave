@@ -1,5 +1,10 @@
 <ul class="post-list">
 {%- for post in posts %}
-<li><time datetime="{{ post.date | htmlDateString }}">{{ post.date | readableDate }}</time><a href="{{ post.url }}">{{ post.data.title }}</a></li>
+<li class="reveal">
+    <a href="{{ post.url }}">
+        <span class="post-title">{{ post.data.title }}</span>
+        <time datetime="{{ post.date | htmlDateString }}">{{ post.date | readableDate }}</time>
+    </a>
+</li>
 {%- endfor %}
 </ul>

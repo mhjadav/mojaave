@@ -10,31 +10,54 @@
     <meta property="og:type" content="website">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:creator" content="@mhjadav">
-    <link rel="canonical" href="https://mojaave.com{{ page.url }}">
+    <meta name="color-scheme" content="light dark">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="canonical" href="https://{{ profile.site }}{{ page.url }}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@400&display=swap">
-    <link rel="stylesheet" href="{{ '/css/main.css' | url }}">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap">
+    <link rel="stylesheet" href="/css/main.css">
+    <script>document.documentElement.classList.add("js");</script>
 </head>
-<body>
-    <div class="wrap">
-        <header class="site-header">
-            <a class="site-name" href="/">Mahipat Jadav</a>
-            <nav class="site-nav">
-                <a href="/blog/">Writing</a>
-                <a href="https://cv.mojaave.com">CV</a>
+<body class="{{ bodyClass }}">
+    <header class="nav">
+        <div class="nav-inner">
+            <a class="nav-name" href="/">{{ profile.name }}</a>
+            <nav class="nav-links">
+                {%- set links = [["Work", "/work/"], ["Writing", "/blog/"], ["CV", "/cv/"]] %}
+                {%- for link in links %}
+                <a href="{{ link[1] }}"{% if page.url.startsWith(link[1]) %} aria-current="page"{% endif %}>{{ link[0] }}</a>
+                {%- endfor %}
             </nav>
-        </header>
-        <main>
-            {{ content | safe }}
-        </main>
-        <footer class="site-footer">
-            <a href="https://github.com/mhjadav">GitHub</a> &middot;
-            <a href="https://linkedin.com/in/mhjadav">LinkedIn</a> &middot;
-            <a href="https://medium.com/@mjadav">Medium</a> &middot;
-            <a href="https://twitter.com/mhjadav">Twitter</a> &middot;
-            <a href="mailto:mj@mojaave.com">mj@mojaave.com</a>
-        </footer>
-    </div>
+        </div>
+    </header>
+
+    <main>
+        {{ content | safe }}
+    </main>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <p>&copy; {% year %} {{ profile.name }}. {{ profile.location }}.</p>
+            <p class="footer-links">
+                {%- for link in profile.links %}
+                <a href="{{ link.url }}">{{ link.label }}</a>
+                {%- endfor %}
+                <a href="mailto:{{ profile.email }}">{{ profile.email }}</a>
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        const revealItems = document.querySelectorAll(".reveal");
+        const observer = new IntersectionObserver((entries) => {
+            for (const entry of entries) {
+                if (!entry.isIntersecting) continue;
+                entry.target.classList.add("is-visible");
+                observer.unobserve(entry.target);
+            }
+        }, { rootMargin: "0px 0px -8% 0px" });
+        revealItems.forEach((item) => observer.observe(item));
+    </script>
 </body>
 </html>

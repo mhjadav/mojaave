@@ -1,0 +1,45 @@
+---
+title: "Work | Mahipat Jadav"
+layout: "base.njk"
+description: "Projects by Mahipat Jadav: AI-native finance software, an AI software factory, edtech, travel and video calling."
+---
+<section class="page-head">
+    <h1 class="reveal">Work</h1>
+    <p class="hero-lede reveal">Fourteen years of products people use every day. Here are the ones I am proudest of.</p>
+</section>
+
+<section class="section">
+    {%- for project in profile.projects %}
+    <article class="project reveal">
+        <div class="project-side">
+            <p class="card-meta">{{ project.company }}</p>
+            <p class="card-meta">{{ project.years }}</p>
+        </div>
+        <div class="project-body">
+            <h2>{{ project.title }}</h2>
+            <p class="project-summary">{{ project.summary }}</p>
+            <ul class="project-points">
+                {%- for point in project.points %}
+                <li>{{ point }}</li>
+                {%- endfor %}
+            </ul>
+            <ul class="tags">
+                {%- for tag in project.tags %}
+                <li>{{ tag }}</li>
+                {%- endfor %}
+            </ul>
+        </div>
+    </article>
+    {%- endfor %}
+</section>
+
+<section class="section">
+    <div class="panel reveal">
+        <h2>Want the full story?</h2>
+        <p>My CV lists every role, with dates and skills.</p>
+        <div class="actions">
+            <a class="button" href="{{ profile.cvFile }}" download>Download CV</a>
+            <a class="button button-quiet" href="/cv/">View CV</a>
+        </div>
+    </div>
+</section>

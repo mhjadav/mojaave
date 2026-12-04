@@ -1,8 +1,14 @@
 ---
 layout: base.njk
 ---
-<article>
-    <h1>{{ title }}</h1>
-    <p class="post-meta">{{ date | readableDate }}</p>
-    {{ content | safe }}
+<article class="post">
+    <header class="post-head">
+        <p class="card-meta"><time datetime="{{ page.date | htmlDateString }}">{{ page.date | readableDate }}</time></p>
+        <h1>{{ title }}</h1>
+        {%- if description %}<p class="hero-lede">{{ description }}</p>{% endif %}
+    </header>
+    <div class="prose">
+        {{ content | safe }}
+    </div>
+    <p class="back-link"><a href="/blog/">← All writing</a></p>
 </article>

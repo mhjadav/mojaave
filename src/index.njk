@@ -1,0 +1,57 @@
+---
+title: "Mahipat Jadav | Software Architect"
+layout: "base.njk"
+description: "Mahipat Jadav is a software architect and engineering leader at Bluecopa. He builds AI-native finance software and writes about the web."
+---
+<section class="hero">
+    <p class="hero-kicker reveal">{{ profile.role }}</p>
+    <h1 class="hero-title reveal">I build software that finance teams run on.</h1>
+    <p class="hero-lede reveal">I lead 8 engineers at Bluecopa. We build an AI-native finance platform, and an AI factory that turns issues into reviewed code.</p>
+    <div class="actions reveal">
+        <a class="button" href="/work/">See my work</a>
+        <a class="button button-quiet" href="{{ profile.cvFile }}" download>Download CV</a>
+    </div>
+</section>
+
+<section class="section">
+    <ul class="stats">
+        {%- for stat in profile.stats %}
+        <li class="stat reveal">
+            <span class="stat-value">{{ stat.value }}</span>
+            <span class="stat-label">{{ stat.label }}</span>
+        </li>
+        {%- endfor %}
+    </ul>
+</section>
+
+<section class="section">
+    <div class="section-head reveal">
+        <h2>Selected work</h2>
+        <a class="more" href="/work/">All work</a>
+    </div>
+    <div class="cards">
+        {%- for project in profile.projects | head(3) %}
+        {% include "project-card.njk" %}
+        {%- endfor %}
+    </div>
+</section>
+
+<section class="section">
+    <div class="section-head reveal">
+        <h2>Recent writing</h2>
+        <a class="more" href="/blog/">All writing</a>
+    </div>
+    {% set posts = collections.posts | reverse | head(4) %}
+    {% include "post-list.njk" %}
+</section>
+
+<section class="section">
+    <div class="panel reveal">
+        <h2>Let's build something.</h2>
+        <p>Open to talks with teams building ambitious AI, SaaS and enterprise products.</p>
+        <div class="actions">
+            <a class="button" href="{{ profile.linkedin }}">Say hello on LinkedIn</a>
+            <a class="button button-quiet" href="mailto:{{ profile.email }}">Send an email</a>
+        </div>
+    </div>
+</section>

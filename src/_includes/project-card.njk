@@ -1,0 +1,10 @@
+<article class="card reveal">
+    <p class="card-meta">{{ project.company }} · {{ project.years }}</p>
+    <h3>{{ project.title }}</h3>
+    <p>{{ project.summary }}</p>
+    <ul class="tags">
+        {%- for tag in project.tags %}
+        <li>{{ tag }}</li>
+        {%- endfor %}
+    </ul>
+</article>
